@@ -1,0 +1,17 @@
+#root {
+  margin: none ;
+  text-align: center;
+}
+
+
+#cardGrande{
+  padding: 2rem;
+  background-color: #9f9f9f;
+  margin: 0.4rem 0 0.4rem 0;
+  width: 100%;
+  text-align: start;
+}
+
+.read-the-docs {
+  color: #888;
+}

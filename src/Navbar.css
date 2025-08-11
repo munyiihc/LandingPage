@@ -1,0 +1,68 @@
+.navbar{
+  padding: 1rem;
+  background-color: #333;
+  color:#fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+#ContNavbar{ 
+    width:100%; display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+    position:relative; }
+
+.nav-link{ 
+    color:#fff; 
+    margin:1rem; }
+
+
+/* Botón hamburguesa (barras) */
+#nav-toggle{ 
+    display:none; 
+    border:0; 
+    background:transparent; 
+    width:40px; 
+    height:32px; 
+    padding:0; 
+    font-size: 2rem;
+    color:white;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+#nav-toggle span{ 
+    display:block; 
+    width:24px; 
+    height:2px; 
+    background:#fff; 
+    margin:5px 0; 
+    transition:transform .2s, opacity .2s; 
+}
+
+/* Menú móvil oculto por defecto */
+.dropdown-menu{
+  display:none; position:absolute; top:100%; right:0; left:0;
+  background:#343a40; padding:0; margin:0; list-style:none; border-top:1px solid rgba(255,255,255,.1);
+}
+.dropdown-menu.show{ display:block; }
+.dropdown-item{ display:block; padding:1rem; color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.08); }
+.dropdown-item:hover{ background:rgba(255,255,255,.08); }
+
+/* SOLO móvil/tablet */
+@media (max-width: 970px){
+  #nav-toggle{ display:inline-flex; align-items:center; justify-content:center; }
+  /* Oculta el menú de escritorio en móvil */
+  .navbar-nav{ display:none; }
+}
+
+/* Desktop intacto: el menú móvil no se muestra */
+@media (min-width: 760px){
+  .dropdown-menu{ display:none !important; }
+}
+
+#pcmenu{
+    display:flex;
+    justify-content: space-between;
+}

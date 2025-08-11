@@ -1,0 +1,15 @@
+.navbar {
+    display: block;
+    justify-content: center;
+}
+
+.footer-fijo {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
